@@ -1,0 +1,15 @@
+# Ignorar carpetas que terminen en "sub" (incluye _sub, -sub, etc.)
+*sub/
+
+# Ignorar imágenes .tif en todos los directorios
+**/*.tif
+
+# Ignorar imágenes .jpg y .jpeg solo en el directorio raíz
+/*.jpg
+/*.jpeg
+
+# Videos grandes
+*.mp4
+
+# macOS
+.DS_Store
